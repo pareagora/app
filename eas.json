@@ -1,0 +1,46 @@
+{
+  "cli": {
+    "appVersionSource": "local"
+  },
+  "build": {
+    "production": {
+      "channel": "production",
+      "ios": {
+        "image": "latest",
+        "resourceClass": "medium"
+      }
+    },
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal",
+      "ios": {
+        "image": "latest",
+        "resourceClass": "medium",
+        "buildConfiguration": "Debug",
+        "env": {
+          "EXPO_USE_HERMES": "true",
+          "EXPO_USE_MODULAR_HEADERS": "true"
+        }
+      }
+    },
+    "preview": {
+      "channel": "preview",
+      "ios": {
+        "image": "latest",
+        "resourceClass": "medium"
+      },
+      "android": {
+        "buildType": "apk"
+      }
+    }
+  },
+  "submit": {
+    "production": {
+      "ios": {
+        "appleId": "app.pareagora@gmail.com",
+        "ascAppId": "6754098668", 
+        "appleTeamId": "M7KN9KY39X"
+      }
+    }
+  }
+}

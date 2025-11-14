@@ -1,8 +1,8 @@
 {
   "expo": {
-    "name": "pareagora53",
-    "slug": "pareagora53",
-    "version": "1.0.0",
+    "name": "pareagora",
+    "slug": "pareagora",
+    "version": "1.0.8",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
@@ -13,17 +13,67 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "app.com.pareagora",
+      "buildNumber": "1",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Usamos sua localização para recursos do app quando necessário.",
+        "NSPhotoLibraryUsageDescription": "Precisamos acessar sua biblioteca para selecionar e salvar imagens.",
+        "NSPhotoLibraryAddUsageDescription": "Precisamos salvar imagens na sua biblioteca.",
+        "LSApplicationQueriesSchemes": [
+          "fb",
+          "instagram",
+          "twitter",
+          "tiktoksharesdk",
+          "whatsapp"
+        ],
+        "ITSAppUsesNonExemptEncryption": false
+      }
     },
     "android": {
+      "versionCode": 108,
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "package": "com.pareagoraapp.app"
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-asset",
+      "expo-font",
+      "expo-sqlite",
+      "expo-build-properties",
+      [
+        "react-native-share",
+        {
+          "ios": [
+            "fb",
+            "instagram",
+            "twitter",
+            "tiktoksharesdk"
+          ],
+          "android": [
+            "com.facebook.katana",
+            "com.instagram.android",
+            "com.twitter.android",
+            "com.zhiliaoapp.musically"
+          ]
+        }
+      ]
+    ],
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/058873ef-500b-4c8c-9e7a-5d47eea8af5b"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "058873ef-500b-4c8c-9e7a-5d47eea8af5b"
+      }
     }
   }
 }
