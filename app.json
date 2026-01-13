@@ -2,7 +2,7 @@
   "expo": {
     "name": "pareagora",
     "slug": "pareagora",
-    "version": "1.0.8",
+    "version": "1.0.6",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
@@ -14,7 +14,7 @@
     },
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "app.com.pareagora",
+      "bundleIdentifier": "com.pareagoraapp.app",
       "buildNumber": "1",
       "infoPlist": {
         "NSLocationWhenInUseUsageDescription": "Usamos sua localização para recursos do app quando necessário.",
@@ -31,12 +31,16 @@
       }
     },
     "android": {
-      "versionCode": 108,
+      "versionCode": 109,
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "package": "com.pareagoraapp.app"
+      "package": "com.pareagoraapp.app",
+      "androidPermissions": [
+        "android.permission.INTERNET",
+        "android.permission.ACCESS_NETWORK_STATE"
+      ]
     },
     "web": {
       "favicon": "./assets/favicon.png"

@@ -37,6 +37,7 @@ const LogarScreen = ({ navigation, route }) => {
   }, [navigation])
 
   const formatarEntrada = (input) => {
+    if (!input) return '';
     const lowerInput = input.toLowerCase();
     const apenasNumeros = lowerInput.replace(/\D/g, '');
     if (apenasNumeros.length === 11) {

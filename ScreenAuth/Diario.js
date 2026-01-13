@@ -53,22 +53,6 @@ const Diario = ({ navigation }) => {
 
                 <View style={styles.wrapperMessages}>
                     <Text style={[styles.label, { marginBottom: 10, textAlign: 'center' }]}>Plano de Ação</Text>
-                    {/*lista.length === 0 ? (
-                        <Text style={styles.noActivitiesText}>Nenhuma atividade</Text>
-                    ) : (
-                        lista.map((atividade, index) => (
-                            <View key={index} style={styles.activityContainer}>
-                                <Text style={styles.label}>{atividade.titulo}</Text>
-                                <Text style={[styles.textRegular, { fontWeight: '900' }]}>Comentários:</Text>
-                                <Text style={styles.textRegular}>{atividade.comentarios}</Text>
-                                <Text style={[styles.textRegular, { fontWeight: '900' }]}>Dúvidas:</Text>
-                                <Text style={styles.textRegular}>{atividade.duvidas}</Text>
-                                <Text style={[styles.textRegular, { fontWeight: '900' }]}>Posição:</Text>
-                                <Text style={styles.textRegular}>{atividade.posicao}</Text>
-                            </View>
-                        ))
-                    )*/}
-
                     <Text style={[styles.paragraph]}>
                         Obrigado por acreditar nesse projeto. Se você chegou até aqui, entendo que você está realmente disposto a mudar de vida.</Text>
                     <Text style={[styles.paragraph]}>
@@ -284,14 +268,6 @@ const Diario = ({ navigation }) => {
 
                     <Text style={[styles.paragraph, { marginTop: 10 }]}>Parar de fumar é uma decisão transformadora e cada esforço conta. Com este plano, você terá uma estrutura clara para alcançar e manter o sucesso.</Text>
                 </View>
-
-                <TouchableOpacity
-                    style={[styles.btnGreenLight, { marginTop: 20, marginBottom: 140 }]}
-                    onPress={() => navigation.navigate('CadastroScreen')}
-                >
-                    <Text style={[styles.textSubmitWhite, { fontSize: 20 }]}>Quero ser VIP!</Text>
-                </TouchableOpacity>
-
             </ScrollView>
 
             <TabBottom navigation={navigation} screen={'Diario'} />

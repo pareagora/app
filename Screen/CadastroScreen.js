@@ -95,7 +95,7 @@ const CadastroScreen = ({ navigation, route }) => {
                     .replace(/\./g, '') // Remove os pontos
                     .replace(/,/g, '.'); // Substitui a vírgula por ponto
                 const numericValue = parseFloat(unFormattedValue);
-                const formatted = currency.mask({ locale: 'pt-BR', currency: 'BRL', value: numericValue })
+                const formatted = currency.mask({ locale: 'pt-BR', currency: 'BRL', value: numericValue });
                 setValue(formatted)
                 setDados(prevDados => ({ ...prevDados, valor: formatted }));
             }
@@ -129,8 +129,8 @@ const CadastroScreen = ({ navigation, route }) => {
     };
 
     const handleChange = (text) => {
-        const unformatado = currency.unmask({ locale: 'pt-BR', currency: 'BRL', value: text })
-        const formatted = currency.mask({ locale: 'pt-BR', currency: 'BRL', value: unformatado })
+        const unformatado = currency.unmask({ locale: 'pt-BR', currency: 'BRL', value: text });
+        const formatted = currency.mask({ locale: 'pt-BR', currency: 'BRL', value: unformatado });
 
         setValue(formatted);
         setDados(prevDados => ({ ...prevDados, valor: unformatado }))
